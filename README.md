@@ -1,5 +1,5 @@
 
-# Hey there! 👋 I'm Gayatri
+# Hey there! I'm Gayatri
 
 Welcome to my GitHub profile!
 
